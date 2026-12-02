@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Catalog lives in src/lib/catalog-data.ts as a verified snapshot of roseluz.com.br; only add products/prices confirmed on the official site.
+- Purchase, sizes, stock and cart always link to the official WooCommerce store; this app is a preview with no checkout.
+- Favorites are preview-only, stored in localStorage and labelled as such.
+- Catalog filters/search/sort live in URL search params (zod-adapter) so links are shareable.
