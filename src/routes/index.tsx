@@ -4,7 +4,7 @@ import { z } from "zod";
 import { ProductCard } from "@/components/ProductCard";
 import { categories, filterProducts, products, sortOptions } from "@/lib/catalog";
 import { useFavorites } from "@/lib/favorites";
-import hero from "@/assets/editorial_sneakers.jpg.asset.json";
+import hero from "@/assets/editorial_sneakers.jpg";
 
 const searchSchema = z.object({
   q: fallback(z.string(), "").optional(),
@@ -45,7 +45,7 @@ function Index() {
     <>
       <section className="relative overflow-hidden">
         <img
-          src={hero.url}
+          src={hero}
           alt="Tênis branco e preto com calça ampla bege em luz natural"
           fetchPriority="high"
           className="h-[340px] w-full object-cover object-[70%_center] sm:h-[420px]"
